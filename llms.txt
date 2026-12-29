@@ -1,0 +1,25 @@
+# Maryam Atika & Company
+
+> Maryam Atika & Company is a freight forwarding, import-export and general trading company based in Karachi, Pakistan, serving clients since 2003. It handles documentation, compliance and logistics for international and domestic shipments by air, sea, road and rail.
+
+## Key facts
+- Business: freight forwarding, import-export, courier services, general traders
+- Founded: 2003
+- Location: Garden View Society, Gulistan-e-Johar, Block 18, Karachi, Sindh, Pakistan
+- Phone: 0321-3495898, 0335-3218843 (24/7 telephone support)
+- WhatsApp: https://api.whatsapp.com/send?phone=923213495898
+- Email: logisticsmaryamatika@gmail.com
+
+## Pages
+- [Home](https://YOURDOMAIN.com/): Overview, services summary, FAQ and quote request
+- [Services](https://YOURDOMAIN.com/service.html): Air, ocean, road and train freight, international and domestic courier, general trading
+- [About](https://YOURDOMAIN.com/about.html): Company background and mission
+- [Contact](https://YOURDOMAIN.com/contact.html): Address, phone numbers, map and quote form
+
+## Services
+- Air Freight: fastest option, suited to time-sensitive or high-value goods
+- Ocean Freight: cost-effective for large quantities on international routes
+- Road Freight: flexible, direct delivery over short to medium distances
+- Train Freight: efficient for heavy or bulk goods over long distances
+- International and Domestic Courier Services: door-to-door delivery with tracking
+- General Traders: buying and selling a wide range of goods
